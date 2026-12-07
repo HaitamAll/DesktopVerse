@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "name": "DesktopVerse bundled characters",
+  "note": "The loader scans character folders; this file is an optional human-readable catalog, not a runtime manifest.",
+  "universes": [
+    {
+      "id": "original",
+      "name": "Original",
+      "directory": "original"
+    },
+    {
+      "id": "league",
+      "name": "League of Legends",
+      "directory": "league"
+    },
+    {
+      "id": "anime",
+      "name": "Anime",
+      "directory": "anime"
+    },
+    {
+      "id": "animals",
+      "name": "Animals",
+      "directory": "animals"
+    }
+  ],
+  "characters": [
+    "original/mochi",
+    "animals/miso",
+    "animals/noir",
+    "animals/ginger",
+    "animals/ash",
+    "animals/snow",
+    "animals/peach"
+  ]
+}

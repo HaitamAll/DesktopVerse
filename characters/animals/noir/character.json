@@ -1,0 +1,140 @@
+{
+  "id": "animals_noir",
+  "name": "Noir",
+  "universe": "Animals",
+  "description": "A sleek black cat with watchful yellow eyes. Art by LuizMelo, CC0.",
+  "author": "LuizMelo",
+  "version": "1.0.0",
+  "default_animation": "idle",
+  "base_scale": 0.75,
+  "pixel_art": true,
+  "preview": "preview.png",
+  "animations": {
+    "idle": {
+      "frames": "idle",
+      "fps": 8.0,
+      "loop": true,
+      "priority": 0
+    },
+    "walk": {
+      "frames": "walk",
+      "fps": 10.0,
+      "loop": true,
+      "priority": 10,
+      "frame_events": {
+        "1": "step",
+        "5": "step"
+      }
+    },
+    "run": {
+      "frames": "run",
+      "fps": 14.0,
+      "loop": true,
+      "priority": 10
+    },
+    "sleep": {
+      "frames": "sleep",
+      "fps": 2.0,
+      "loop": true,
+      "priority": 5
+    },
+    "react": {
+      "frames": "react",
+      "fps": 8.0,
+      "loop": false,
+      "priority": 40
+    },
+    "special": {
+      "frames": "special",
+      "fps": 10.0,
+      "loop": false,
+      "priority": 60
+    },
+    "sit": {
+      "frames": "sit",
+      "fps": 1.0,
+      "loop": true,
+      "priority": 0
+    },
+    "itch": {
+      "frames": "itch",
+      "fps": 8.0,
+      "loop": false,
+      "priority": 30
+    },
+    "groom": {
+      "frames": "groom",
+      "fps": 6.0,
+      "loop": true,
+      "priority": 0
+    },
+    "lay": {
+      "frames": "lay",
+      "fps": 8.0,
+      "loop": false,
+      "priority": 20
+    }
+  },
+  "interactions": {
+    "on_click": "special",
+    "on_double_click": "special",
+    "on_hover": "react"
+  },
+  "behavior": {
+    "notice_cursor": true,
+    "idle_activity_chance": 0.22,
+    "idle_activities": [
+      {
+        "animation": "sit",
+        "weight": 3,
+        "duration_ms": 6000,
+        "cooldown_ms": 15000
+      },
+      {
+        "animation": "groom",
+        "weight": 2,
+        "duration_ms": 4000,
+        "cooldown_ms": 20000
+      },
+      {
+        "animation": "itch",
+        "weight": 1,
+        "duration_ms": 1200,
+        "cooldown_ms": 30000
+      }
+    ],
+    "walk_variant": {
+      "animation": "run",
+      "chance": 0.3,
+      "speed": 1.6
+    },
+    "pre_sleep": "lay"
+  },
+  "shadow": true,
+  "variants": {
+    "ghost": {
+      "name": "Ghost Noir",
+      "description": "A spectral midnight-blue cat with frosty eyes. Art by LuizMelo, CC0; palette variant.",
+      "palette": {
+        "#1d2020": "#26344d",
+        "#2d3131": "#405d80",
+        "#101212": "#151d2b",
+        "#171919": "#1d2839",
+        "#131616": "#18202e",
+        "#b5aa30": "#8ce8ff"
+      }
+    },
+    "ember": {
+      "name": "Ember Noir",
+      "description": "A warm ember-toned cat with amber eyes. Art by LuizMelo, CC0; palette variant.",
+      "palette": {
+        "#1d2020": "#3a1f14",
+        "#2d3131": "#6b3a22",
+        "#101212": "#24130c",
+        "#171919": "#2c1810",
+        "#131616": "#20110b",
+        "#b5aa30": "#ffd166"
+      }
+    }
+  }
+}

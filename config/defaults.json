@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "pet_scale": 0.72,
+  "walk_speed": 46,
+  "animation_speed": 1.0,
+  "always_on_top": true,
+  "auto_wander": true,
+  "active_character": "original_mochi"
+}

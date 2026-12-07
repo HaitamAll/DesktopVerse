@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# User-specific state (defaults live in config/defaults.json)
+config/settings.json
+data/*.db
+data/logs/
+data/smoke/
+data/pack_cache.json*
+
+# Packaging
+build/
+dist/
+*.egg-info/

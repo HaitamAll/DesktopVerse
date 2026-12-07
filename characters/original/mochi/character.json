@@ -1,0 +1,50 @@
+{
+  "id": "original_mochi",
+  "name": "Mochi",
+  "universe": "Original",
+  "description": "A sleepy little cat who wandered out of a cozy dream. Placeholder companion for DesktopVerse.",
+  "author": "DesktopVerse",
+  "version": "1.0.0",
+  "default_animation": "idle",
+  "base_scale": 1.0,
+  "animations": {
+    "idle": {
+      "frames": "idle",
+      "fps": 6,
+      "loop": true,
+      "priority": 0
+    },
+    "walk": {
+      "frames": "walk",
+      "fps": 10,
+      "loop": true,
+      "priority": 10
+    },
+    "sleep": {
+      "frames": "sleep",
+      "fps": 2,
+      "loop": true,
+      "priority": 5
+    },
+    "react": {
+      "frames": "react",
+      "fps": 9,
+      "loop": false,
+      "priority": 40
+    },
+    "special": {
+      "frames": "special",
+      "fps": 12,
+      "loop": false,
+      "priority": 60
+    }
+  },
+  "interactions": {
+    "on_click": "special",
+    "on_double_click": "special",
+    "on_hover": "react"
+  },
+  "behavior": {
+    "notice_cursor": true
+  }
+}

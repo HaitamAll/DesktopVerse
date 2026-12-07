@@ -1,0 +1,3 @@
+# DesktopVerse runtime dependencies
+PySide6>=6.7,<7
+Pillow>=10,<14
