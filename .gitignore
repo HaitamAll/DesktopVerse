@@ -1,4 +1,5 @@
 .venv/
+.venv3d/
 __pycache__/
 *.py[cod]
 *.log
@@ -14,3 +15,6 @@ data/pack_cache.json*
 build/
 dist/
 *.egg-info/
+
+# Local convenience copy of the built executable
+/DesktopVerse.exe

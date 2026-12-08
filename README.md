@@ -59,14 +59,26 @@ The cats were sliced from their source sheets with the new
 - [x] `pixel_art` pack flag for nearest-neighbor scaling
 - [x] Validated pack metadata cache for fast startup
 
+### Milestone 4 - community catalog
+
+- [x] Static, data-only catalog format with relative pack and preview URLs
+- [x] SHA-256 and exact-size verification before installation
+- [x] Safe ZIP extraction: no traversal, absolute paths, symlinks or ZIP bombs
+- [x] Discover page with search, universe filter, installed state and install progress
+- [x] Download through Qt Network, local file catalogs and HTTP(S) catalogs
+- [x] Request timeout and clear HTTP or timeout errors in the Discover page
+- [x] `tools/build_catalog.py` to zip packs and generate the catalog
+- [x] `tools/validate_pack.py` and `tools/validate_catalog.py` for CI and authors
+- [x] Runtime engine unchanged: catalog, download and install are a separate layer
+
 ### Planned next, deliberately not built yet
 
 - [ ] Start with Windows
-- [ ] Zip import and a drag-and-drop pack install flow
+- [ ] Drag-and-drop pack installation
 - [ ] Sound effects and richer personality settings
 - [ ] More animal, fantasy and anime packs
-- [ ] Downloadable packs and a community catalog
-- [ ] PyInstaller packaging (tested build and `.spec` file)
+- [ ] A hosted community catalog with moderation and signing
+- [ ] Rebuild and sign the packaged application after each release
 
 ---
 
@@ -155,6 +167,19 @@ The destination is built from safe slugs:
 missing manifests and invalid packs are rejected with a readable message. When
 the library was empty, the first successfully installed character is activated
 and appears on the desktop immediately.
+
+### Community catalog
+
+Open **Discover** in the sidebar to browse the community catalog. Each card
+shows the pack author, version, size, license and a preview. **Download &
+install** fetches the ZIP, checks its SHA-256 and exact byte size, then installs
+it through the same validator as a local folder. A bad checksum or unsafe
+archive is rejected and removed.
+
+The app ships with a local sample catalog at `catalog/catalog.json`. To point it
+at a hosted catalog, set `DESKTOPVERSE_CATALOG_URL` before launch. See
+[`catalog/README.md`](catalog/README.md) for the schema, hosting notes and the
+build and validation commands.
 
 ### Companion controls
 
@@ -428,7 +453,7 @@ desktop.
 python -m unittest discover -s tests -t . -v
 ```
 
-Coverage in Milestone 2 plus the art pipeline (95 tests):
+Coverage in Milestone 2, the art pipeline and Milestone 4 (123 tests):
 
 - settings clamping, defaults, corrupt files and round-trip persistence
 - bundled pack discovery, invalid JSON, missing folders, path escapes,
@@ -454,6 +479,11 @@ Coverage in Milestone 2 plus the art pipeline (95 tests):
   install path
 - multiple sessions, independent positions, per-session shutdown persistence and
   hide/show behavior
+- catalog schema, duplicate and unsafe IDs, relative URLs, sizes and checksums
+- safe ZIP extraction: traversal, absolute paths, symlinks, missing manifests
+- local catalog downloads, checksum mismatch cleanup and archive installation
+- HTTP catalog and download success, HTTP status errors, request timeouts and
+  stalled responses
 
 ---
 

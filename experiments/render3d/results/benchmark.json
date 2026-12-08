@@ -1,0 +1,290 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26100-SP0",
+    "processor": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "logical_cpus": 8,
+    "gpu": "NVIDIA GeForce GTX 1650",
+    "panda_renderer": {
+      "vendor": "Intel",
+      "renderer": "Intel(R) UHD Graphics 630",
+      "version": "4.6.0 - Build 27.20.100.9168"
+    },
+    "python": "3.14.6"
+  },
+  "settings": {
+    "seconds": 3.0,
+    "three_d_buffer": [
+      512,
+      512
+    ],
+    "two_d_canvas": [
+      256,
+      256
+    ],
+    "panda_startup_seconds": 0.327
+  },
+  "three_d_max": [
+    {
+      "characters": 1,
+      "load_seconds": 0.07,
+      "first_frame_ms": 548.3,
+      "frames": 476,
+      "wall_seconds": 3.0,
+      "frames_per_second_total": 158.5,
+      "fps_per_character": 158.5,
+      "cycles_per_second": 158.5,
+      "frame_ms_p50": 5.93,
+      "frame_ms_p95": 6.9,
+      "cpu_percent": 90.0,
+      "rss_mb_start": 144.4,
+      "rss_mb_end": 145.0,
+      "sustainable_at_30fps": 4.8,
+      "gpu": {
+        "available": true,
+        "samples": 8,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 3,
+          "utilization_avg_percent": 1.8,
+          "utilization_max_percent": 4.8
+        }
+      }
+    },
+    {
+      "characters": 2,
+      "load_seconds": 0.01,
+      "first_frame_ms": 6.4,
+      "frames": 500,
+      "wall_seconds": 3.01,
+      "frames_per_second_total": 166.2,
+      "fps_per_character": 83.1,
+      "cycles_per_second": 83.1,
+      "frame_ms_p50": 5.93,
+      "frame_ms_p95": 6.89,
+      "cpu_percent": 94.0,
+      "rss_mb_start": 145.1,
+      "rss_mb_end": 145.1,
+      "sustainable_at_30fps": 4.8,
+      "gpu": {
+        "available": true,
+        "samples": 16,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 6,
+          "utilization_avg_percent": 2.1,
+          "utilization_max_percent": 5.5
+        }
+      }
+    },
+    {
+      "characters": 4,
+      "load_seconds": 0.01,
+      "first_frame_ms": 6.4,
+      "frames": 512,
+      "wall_seconds": 3.01,
+      "frames_per_second_total": 170.0,
+      "fps_per_character": 42.5,
+      "cycles_per_second": 42.5,
+      "frame_ms_p50": 5.8,
+      "frame_ms_p95": 6.74,
+      "cpu_percent": 98.1,
+      "rss_mb_start": 145.5,
+      "rss_mb_end": 142.7,
+      "sustainable_at_30fps": 4.9,
+      "gpu": {
+        "available": true,
+        "samples": 25,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 9,
+          "utilization_avg_percent": 2.3,
+          "utilization_max_percent": 5.6
+        }
+      }
+    }
+  ],
+  "three_d_paced_30fps": [
+    {
+      "characters": 1,
+      "target_fps": 30.0,
+      "frames": 90,
+      "wall_seconds": 3.0,
+      "fps_per_character": 30.0,
+      "frame_ms_p50": 5.81,
+      "frame_ms_p95": 7.12,
+      "cpu_percent": 21.4,
+      "rss_mb_start": 142.8,
+      "rss_mb_end": 142.8,
+      "gpu": {
+        "available": true,
+        "samples": 34,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 12,
+          "utilization_avg_percent": 1.8,
+          "utilization_max_percent": 5.6
+        }
+      }
+    },
+    {
+      "characters": 2,
+      "target_fps": 30.0,
+      "frames": 180,
+      "wall_seconds": 3.0,
+      "fps_per_character": 30.0,
+      "frame_ms_p50": 5.72,
+      "frame_ms_p95": 6.75,
+      "cpu_percent": 39.6,
+      "rss_mb_start": 142.9,
+      "rss_mb_end": 142.9,
+      "gpu": {
+        "available": true,
+        "samples": 43,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 15,
+          "utilization_avg_percent": 1.6,
+          "utilization_max_percent": 5.6
+        }
+      }
+    },
+    {
+      "characters": 4,
+      "target_fps": 30.0,
+      "frames": 348,
+      "wall_seconds": 3.01,
+      "fps_per_character": 28.9,
+      "frame_ms_p50": 5.82,
+      "frame_ms_p95": 6.99,
+      "cpu_percent": 69.5,
+      "rss_mb_start": 142.9,
+      "rss_mb_end": 143.1,
+      "gpu": {
+        "available": true,
+        "samples": 52,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 18,
+          "utilization_avg_percent": 1.6,
+          "utilization_max_percent": 5.6
+        }
+      }
+    }
+  ],
+  "two_d_baked": [
+    {
+      "characters": 1,
+      "source": "experiments/render3d/baked/fox",
+      "issues": 0,
+      "load_seconds": 0.035,
+      "canvas": [
+        256,
+        256
+      ],
+      "frames": 89805,
+      "wall_seconds": 3.0,
+      "frames_per_second_total": 29934.8,
+      "fps_per_character": 29934.8,
+      "frame_us_p50": 30.1,
+      "frame_us_p95": 42.5,
+      "cpu_percent": 106.2,
+      "rss_mb_start": 132.3,
+      "rss_mb_end": 138.2,
+      "gpu": {
+        "available": true,
+        "samples": 58,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 21,
+          "utilization_avg_percent": 1.4,
+          "utilization_max_percent": 5.6
+        }
+      }
+    },
+    {
+      "characters": 2,
+      "source": "experiments/render3d/baked/fox",
+      "issues": 0,
+      "load_seconds": 0.02,
+      "canvas": [
+        256,
+        256
+      ],
+      "frames": 89156,
+      "wall_seconds": 3.0,
+      "frames_per_second_total": 29718.5,
+      "fps_per_character": 14859.3,
+      "frame_us_p50": 30.5,
+      "frame_us_p95": 44.6,
+      "cpu_percent": 113.0,
+      "rss_mb_start": 135.9,
+      "rss_mb_end": 129.1,
+      "gpu": {
+        "available": true,
+        "samples": 63,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 24,
+          "utilization_avg_percent": 1.2,
+          "utilization_max_percent": 5.6
+        }
+      }
+    },
+    {
+      "characters": 4,
+      "source": "experiments/render3d/baked/fox",
+      "issues": 0,
+      "load_seconds": 0.02,
+      "canvas": [
+        256,
+        256
+      ],
+      "frames": 89508,
+      "wall_seconds": 3.0,
+      "frames_per_second_total": 29835.0,
+      "fps_per_character": 7458.8,
+      "frame_us_p50": 30.2,
+      "frame_us_p95": 44.2,
+      "cpu_percent": 110.4,
+      "rss_mb_start": 127.5,
+      "rss_mb_end": 129.0,
+      "gpu": {
+        "available": true,
+        "samples": 69,
+        "utilization_avg_percent": 0.0,
+        "utilization_max_percent": 0.0,
+        "memory_max_mib": 278.0,
+        "intel_3d": {
+          "available": true,
+          "samples": 27,
+          "utilization_avg_percent": 1.1,
+          "utilization_max_percent": 5.6
+        }
+      }
+    }
+  ]
+}

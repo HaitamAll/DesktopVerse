@@ -36,6 +36,7 @@ from core.controller import DesktopVerseController
 from core.paths import APP_ICON, CONFIG_DIR, DATA_DIR, USER_CHARACTERS_DIR
 from core.version import APP_VERSION
 from models.character import Character
+from ui.catalog_page import DiscoverPage
 from ui.character_library import CharacterLibraryPage
 from ui.settings_form import SettingsForm
 from ui.widgets import clear_layout, empty_state, make_button, preview_label, section_heading, status_pill
@@ -44,6 +45,7 @@ NAV_ITEMS = (
     ("home", "Home"),
     ("companions", "My Companions"),
     ("library", "Character Library"),
+    ("discover", "Discover"),
     ("settings", "Settings"),
     ("about", "About"),
 )
@@ -167,6 +169,7 @@ class ControlPanel(QMainWindow):
         self._home_page, self._home_layout = self._new_scroll_page()
         self._companions_page, self._companions_layout = self._new_scroll_page()
         self._library_page = CharacterLibraryPage(self._controller)
+        self._discover_page = DiscoverPage(self._controller)
         self._settings_page = self._build_settings_page()
         self._about_page = self._build_about_page()
 
@@ -174,6 +177,7 @@ class ControlPanel(QMainWindow):
             ("home", self._home_page),
             ("companions", self._companions_page),
             ("library", self._library_page),
+            ("discover", self._discover_page),
             ("settings", self._settings_page),
             ("about", self._about_page),
         )

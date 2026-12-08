@@ -164,6 +164,15 @@ class DesktopVerseController(QObject):
     def install_pack(self, source_dir: Path) -> InstallResult:
         initialized_before = self._collection.is_initialized()
         result = self._installer.install(source_dir, set(self._catalog))
+        return self._apply_install(result, initialized_before)
+
+    def install_pack_archive(self, archive_path: Path) -> InstallResult:
+        """Install a downloaded ZIP through the same validation path."""
+        initialized_before = self._collection.is_initialized()
+        result = self._installer.install_archive(archive_path, set(self._catalog))
+        return self._apply_install(result, initialized_before)
+
+    def _apply_install(self, result: InstallResult, initialized_before: bool) -> InstallResult:
         if not result.success:
             return result
 

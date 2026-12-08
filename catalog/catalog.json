@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "name": "DesktopVerse Community",
+  "updated": "2026-12-08",
+  "packs": [
+    {
+      "id": "animals_ash",
+      "name": "Ash",
+      "universe": "Animals",
+      "description": "A silver tabby with soft grey stripes and yellow eyes. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_ash.zip",
+      "sha256": "cf35826db67d1ceb38990163c283e6251a34f044a4596da07d47792a52389144",
+      "size": 48606,
+      "preview": "previews/animals_ash.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "animals_ginger",
+      "name": "Ginger",
+      "universe": "Animals",
+      "description": "A warm orange tabby with a curious streak. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_ginger.zip",
+      "sha256": "a7ac519780400e7eec20891ffaf39bf1c40ae76702e22da811927d25a5136c6a",
+      "size": 43962,
+      "preview": "previews/animals_ginger.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "animals_miso",
+      "name": "Miso",
+      "universe": "Animals",
+      "description": "A cream Siamese cat with bright blue eyes. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_miso.zip",
+      "sha256": "16a35124d2160ab96c0a12f254e78f6429791d6529507e5d934c8507eca60651",
+      "size": 39089,
+      "preview": "previews/animals_miso.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "animals_noir",
+      "name": "Noir",
+      "universe": "Animals",
+      "description": "A sleek black cat with watchful yellow eyes. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_noir.zip",
+      "sha256": "49c93b7a95d055080709870985b5e7672195db5fa183d0db211ff88b7bc70d69",
+      "size": 36331,
+      "preview": "previews/animals_noir.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "animals_peach",
+      "name": "Peach",
+      "universe": "Animals",
+      "description": "A rosy grey sphynx cat with bright blue eyes. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_peach.zip",
+      "sha256": "96c4bd32e56d16784f3fb9a0035850302931c371672e4dbadb9eae970a8bc44b",
+      "size": 44484,
+      "preview": "previews/animals_peach.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "animals_snow",
+      "name": "Snow",
+      "universe": "Animals",
+      "description": "A fluffy white cat with a calm gaze. Art by LuizMelo, CC0.",
+      "author": "LuizMelo",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/animals_snow.zip",
+      "sha256": "0306f63477193511857fe3fe4dabaf221399a30109d84106b619399628ee145e",
+      "size": 46874,
+      "preview": "previews/animals_snow.png",
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "original_mochi",
+      "name": "Mochi",
+      "universe": "Original",
+      "description": "A sleepy little cat who wandered out of a cozy dream. Placeholder companion for DesktopVerse.",
+      "author": "DesktopVerse",
+      "version": "1.0.0",
+      "license": "See pack credits",
+      "download": "packs/original_mochi.zip",
+      "sha256": "8134477f19ada99d1ab6d64c83da07b3a07ddaf0afdba318af56b43810bac696",
+      "size": 760741,
+      "preview": "previews/original_mochi.png",
+      "tags": [
+        "original"
+      ]
+    }
+  ]
+}

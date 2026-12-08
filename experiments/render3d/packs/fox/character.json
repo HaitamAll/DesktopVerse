@@ -1,0 +1,32 @@
+{
+  "format": "desktopverse-3d",
+  "version": 1,
+  "id": "experiment_fox",
+  "name": "Fox",
+  "universe": "Experiments",
+  "description": "A low-poly fox used to validate real-time GLB rendering, skeletal animation and transparent desktop composition.",
+  "author": "DesktopVerse experiment",
+  "character_version": "1.0.0",
+  "model": "model.glb",
+  "preview": "preview.png",
+  "default_animation": "idle",
+  "scale": 1.0,
+  "camera": {
+    "fov": 38,
+    "distance": 2.0,
+    "height": 0.18,
+    "yaw": 35
+  },
+  "animations": {
+    "idle": {"clip": "Survey", "loop": true, "fps": 24},
+    "walk": {"clip": "Walk", "loop": true, "fps": 24},
+    "run": {"clip": "Run", "loop": true, "fps": 24}
+  },
+  "effects": [],
+  "license": {
+    "type": "CC0-1.0 (model); CC-BY-4.0 (rigging, animation and glTF conversion)",
+    "file": "LICENSE.txt",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox",
+    "attribution": "Model: PixelMannen (CC0). Rigging and animation: tomkranis (CC-BY-4.0). glTF conversion: @AsoboStudio and @scurest (CC-BY-4.0)."
+  }
+}

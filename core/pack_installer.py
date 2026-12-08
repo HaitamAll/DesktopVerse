@@ -12,11 +12,13 @@ from __future__ import annotations
 import logging
 import re
 import shutil
+import tempfile
 import unicodedata
 from dataclasses import dataclass
 from pathlib import Path
 
 from core.character_loader import CharacterLoader, LoadIssue, PackError
+from core.pack_archive import ArchiveError, safe_extract_zip
 from models.character import Character
 
 logger = logging.getLogger(__name__)
@@ -39,6 +41,15 @@ class PackInstaller:
     @property
     def install_root(self) -> Path:
         return self._install_root
+
+    def install_archive(self, archive_path: Path, existing_ids: set[str]) -> InstallResult:
+        """Validate and install one downloaded ZIP pack."""
+        try:
+            with tempfile.TemporaryDirectory(prefix="desktopverse-pack-") as temp:
+                root = safe_extract_zip(Path(archive_path), Path(temp))
+                return self.install(root, existing_ids)
+        except ArchiveError as exc:
+            return InstallResult(False, f"This archive is not a valid character pack: {exc}")
 
     def install(self, source_dir: Path, existing_ids: set[str]) -> InstallResult:
         source = Path(source_dir).expanduser().resolve()
